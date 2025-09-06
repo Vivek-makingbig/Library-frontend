@@ -1,0 +1,131 @@
+ body{
+    display: flex;
+    padding: 2px;
+    justify-content: center;
+    background-color: rgb(248, 246, 186);
+}
+#container {
+ margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 100vh;
+  /* background: #f7f9fc; */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 2px;
+}
+
+/* Form styling */
+#form {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 350px;
+  transition: transform 0.2s ease-in-out;
+}
+
+#form:hover {
+  transform: scale(1.02);
+}
+
+/* Input fields */
+#form input {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: border 0.2s;
+}
+
+#form input:focus {
+  border: 1px solid #4a90e2;
+  box-shadow: 0px 0px 6px rgba(74, 144, 226, 0.4);
+}
+
+/* Buttons */
+#form button {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s ease-in-out;
+}
+
+#form button[type="submit"] {
+  background: #4a90e2;
+  color: white;
+}
+
+#form button[type="submit"]:hover {
+  background: #357abd;
+}
+
+#form button[type="button"] {
+  background: #f39c12;
+  color: white;
+}
+
+#form button[type="button"]:hover {
+  background: #d68910;
+}
+
+/* Issued Books Section */
+.issued-books {
+  margin-top: 30px;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+  width: 400px;
+  text-align: left;
+}
+
+.issued-books h2 {
+  margin-bottom: 15px;
+  font-size: 20px;
+  color: #333;
+  border-bottom: 2px solid #4a90e2;
+  padding-bottom: 8px;
+}
+
+.issued-books ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.issued-books li {
+  background: #f4f6f9;
+  margin-bottom: 10px;
+  padding: 12px;
+  border-radius: 8px;
+  border-left: 5px solid #4a90e2;
+  font-size: 14px;
+  line-height: 1.4;
+  transition: transform 0.2s ease-in-out;
+}
+
+.issued-books li:hover {
+  transform: translateX(5px);
+  background: #eaf1fb;
+}
+
+
+#display{
+    display: flex;
+    height: 420px;
+    width: 306px;
+    background-color: #ed8585;
+    /* z-index: 2; */
+    margin-top: -391px;
+    border-radius: 22px;
+    margin-left: 788px;
+}
